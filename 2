@@ -1,0 +1,14 @@
+CC=gcc
+CFLAGS=-Wall -Wextra -Werror
+
+BUILD=../build
+TARGET=Quest_1
+
+all:
+	mkdir -p $(BUILD)
+	$(CC) $(CFLAGS) dmanager_module.c -o $(BUILD)/$(TARGET)
+
+clean:
+	rm -rf $(BUILD)
+
+rebuild: clean all
